@@ -4,7 +4,7 @@
   "library_source": {
     "provider": "Jarvis-Examples",
     "index_url": "https://raw.githubusercontent.com/Pengxuan-Zhu-Phys/Jarvis-Examples/main/catalog/official_project_library.json",
-    "notes": "This remote JSON is the live source for Jarvis project browse/list/info/fetch. Jarvis-HEP provides only the client plus cache and packaged metadata fallback; official archives are GitHub Release assets. Public projects need no key; restricted entries require JARVIS_PROJECT_FETCH_KEY or `Jarvis project fetch NAME --key`."
+    "notes": "This remote JSON is the live source for Jarvis project browse/info/fetch. Jarvis-HEP provides only the client plus cache and packaged metadata fallback; official archives are GitHub Release assets. Public projects need no key; restricted entries require JARVIS_PROJECT_FETCH_KEY or `Jarvis project fetch NAME --key`."
   },
   "projects": [
     {
