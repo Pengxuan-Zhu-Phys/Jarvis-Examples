@@ -48,7 +48,7 @@ index and retries once.
 Jarvis project browse
 
 # Public
-Jarvis project fetch Eggbox
+Jarvis project fetch EggBox
 
 # Restricted (pick one)
 Jarvis project fetch GMFit --key 'YOUR_KEY'
@@ -72,10 +72,12 @@ Jarvis project encrypt MyPrivate_repro_….tar.gz --key 'YOUR_KEY'
 ```
 
 Upload the resulting `.tar.gz` or `.jenc` to a GitHub Release first, then add
-or update the catalog row with its current asset URL. Update the Eggbox entry
+or update the catalog row with its current asset URL. Update the EggBox entry
 when a new sampler example changes the published archive. Do not commit official
 project archives **or project worktrees** to this repository, and do not add a
 row before its asset exists.
+
+The [EggBox card rename list](eggbox-card-renames.json) maps old filenames to their replacements under `bin/` in the working project. Update the catalog entrypoint after uploading the archive that contains its new filename.
 
 For example:
 
