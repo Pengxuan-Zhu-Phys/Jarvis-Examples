@@ -1,9 +1,16 @@
 # Jarvis-Examples
 
-The Git repository contains the live [official project catalog](catalog/) for
-Jarvis and links to the corresponding GitHub Release assets. Project worktrees
-are intentionally local-only and ignored by Git; publish a `.tar.gz` or
-encrypted `.tar.gz.jenc` as a Release asset, then add its URL to the catalog.
-Local release files are ignored and uploaded explicitly rather than committed.
+This repository contains the [official project catalog](catalog/README.md) of
+Jarvis-HEP. Each catalog entry links to a project archive. The archives are
+release assets of this repository, so its Git tree contains no project files.
 
-See [catalog/README.md](catalog/README.md) for the catalog and release contract.
+To see the projects and download one:
+
+```bash
+Jarvis project browse
+Jarvis project info EggBox
+Jarvis project fetch EggBox
+```
+
+[Standalone projects](https://pengxuan-zhu-phys.github.io/Jarvis-Docs/running/project/) in the online documentation explains
+how to use a project after the download.

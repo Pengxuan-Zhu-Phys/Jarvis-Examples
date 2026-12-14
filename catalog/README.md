@@ -15,8 +15,7 @@ GitHub Release asset (.tar.gz or .tar.gz.jenc)
 ```
 
 There is no PyPI catalog package. `Jarvis-HEP` supplies the client, decrypt, and
-unpack code only. End users and maintainers use the Jarvis CLI, not raw
-`openssl` commands.
+unpack code only. Use the Jarvis CLI, not raw `openssl` commands.
 
 ## Index URL
 
@@ -41,7 +40,7 @@ The snapshot contains project metadata. `fetch` downloads the archive from the
 selected entry's `archive_url`. If that download fails, the client refreshes the
 index and retries once.
 
-## End-user commands (only these)
+## Commands
 
 ```bash
 # See which projects need a key.
@@ -59,48 +58,6 @@ Jarvis project info GMFit
 ```
 
 `browse` shows **Access** (`public` / `restricted`) and **Key** (`no` / `required`).
-
-## Maintainer commands (also CLI only)
-
-```bash
-# Pack + encrypt in one step → *.tar.gz.jenc.
-Jarvis project pack MyPrivate --repro --encrypt --key 'YOUR_KEY'
-
-# Or encrypt an existing tarball
-Jarvis project pack MyPrivate --repro
-Jarvis project encrypt MyPrivate_repro_….tar.gz --key 'YOUR_KEY'
-```
-
-Upload the resulting `.tar.gz` or `.jenc` to a GitHub Release first, then add
-or update the catalog row with its current asset URL. Update the EggBox entry
-when a new sampler example changes the published archive. Do not commit official
-project archives **or project worktrees** to this repository, and do not add a
-row before its asset exists.
-
-The [EggBox card rename list](eggbox-card-renames.json) maps old filenames to their replacements under `bin/` in the working project. Update the catalog entrypoint after uploading the archive that contains its new filename.
-
-For example:
-
-```json
-{
-  "name": "MyPrivate",
-  "access": "restricted",
-  "requires_key": true,
-  "encryption": {
-    "scheme": "openssl-aes-256-cbc",
-    "hint": "Ask the collaboration lead for the fetch key"
-  },
-  "archive_url": "https://github.com/OWNER/Jarvis-Examples/releases/download/TAG/MyPrivate_repro_….tar.gz.jenc",
-  "archive_root": ".",
-  "entrypoint": "bin/….yaml",
-  "summary": "…"
-}
-```
-
-Do **not** push any project tree or archive to this repository. Keep project
-sources local; GitHub stores only this catalog on `main` and the published
-packages as Release assets. Restricted packages must be uploaded only as their
-encrypted `.jenc` asset.
 
 ## Schema notes
 
