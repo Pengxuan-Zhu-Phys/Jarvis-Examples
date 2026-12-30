@@ -52,9 +52,9 @@
     {
       "name": "GMFit",
       "category": "global-fit",
-      "summary": "Georgi-Machacek global fit with Random, PTMCMC, AMMCMC and Dynesty scan cards.",
+      "summary": "Georgi-Machacek global fit with four scan cards, the manuscript draft and reproducibility notes.",
       "entrypoint": "bin/GMFit.yaml",
-      "archive_url": "https://github.com/Pengxuan-Zhu-Phys/Jarvis-Examples/releases/download/latest/GMFit_share_123003_02.tar.gz.jenc",
+      "archive_url": "https://github.com/Pengxuan-Zhu-Phys/Jarvis-Examples/releases/download/latest/GMFit_repro_123004_01.tar.gz.jenc",
       "archive_root": ".",
       "access": "restricted",
       "requires_key": true,
