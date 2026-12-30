@@ -52,9 +52,9 @@
     {
       "name": "GMFit",
       "category": "global-fit",
-      "summary": "GM global-fit scans with the native GMFit calculator (restricted share package).",
-      "entrypoint": "bin/GMFit_Validation_CSV.yaml",
-      "archive_url": "https://github.com/Pengxuan-Zhu-Phys/Jarvis-Examples/releases/download/latest/GMFit_Linux_Source_2026-09-10.tar.gz.jenc",
+      "summary": "Georgi-Machacek global fit with Random, PTMCMC, AMMCMC and Dynesty scan cards.",
+      "entrypoint": "bin/GMFit.yaml",
+      "archive_url": "https://github.com/Pengxuan-Zhu-Phys/Jarvis-Examples/releases/download/latest/GMFit_share_123003_02.tar.gz.jenc",
       "archive_root": ".",
       "access": "restricted",
       "requires_key": true,
@@ -62,7 +62,7 @@
         "scheme": "openssl-aes-256-cbc",
         "hint": "Request the GMFit project fetch key from the project maintainer."
       },
-      "compatibility_notes": "Clean Linux source package with GMCalc, SPheno-GM, RGE, pinned dependency archives, and HS/HB documentation; runtime outputs, images, logs, calculators, checkpoints, compiled libraries, and build products are excluded."
+      "compatibility_notes": "Install HiggsTools 1.4.0, HBDataSet v1.8 and HSDataSet v1.2 with Jarvis-Forge. The first run builds GMCALC, SPheno-GM, RGE and LoopTools from source. Start a new scan with the updated theory checks."
     },
     {
       "name": "HinoLLP",
